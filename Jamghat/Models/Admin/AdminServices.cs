@@ -319,7 +319,7 @@ namespace Jamghat.Models.Admin
                     {
                         Id = Convert.ToInt32(dr["Id"]),
                         ItemId = dr["ItemId"] != DBNull.Value ? Convert.ToInt32(dr["ItemId"]) : null,
-                        ImagePath = dr["ImagePath"].ToString()
+                        ImagePaths = JsonSerializer.Deserialize<List<string>>(dr["ImagePath"].ToString())
                     });
                 }
 

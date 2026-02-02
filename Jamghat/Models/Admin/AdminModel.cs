@@ -84,6 +84,8 @@ public class InternshipRequestDto
             public int Id { get; set; }
             public int? ItemId { get; set; }
             public string ImagePath { get; set; }
+
+            public List<string> ImagePaths { get; set; } = new();
         }
 
 
