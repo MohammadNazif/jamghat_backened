@@ -18,9 +18,9 @@
     ]
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "ApplyInternship",
-    "RelativePath": "api/Admin/apply",
+    "RelativePath": "api/AdminApi/apply",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -89,9 +89,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "GetAllContactForms",
-    "RelativePath": "api/Admin/contactforms",
+    "RelativePath": "api/AdminApi/contactforms",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -99,9 +99,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "GetAll",
-    "RelativePath": "api/Admin/getintershipData",
+    "RelativePath": "api/AdminApi/getintershipData",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -119,9 +119,9 @@
     ]
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "GetPdfs",
-    "RelativePath": "api/Admin/getpdf",
+    "RelativePath": "api/AdminApi/getpdf",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -129,9 +129,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "GetImages",
-    "RelativePath": "api/Admin/images",
+    "RelativePath": "api/AdminApi/images",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -145,9 +145,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "Login",
-    "RelativePath": "api/Admin/InserContactForm",
+    "RelativePath": "api/AdminApi/InserContactForm",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -161,9 +161,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "InsertPdf",
-    "RelativePath": "api/Admin/insertpdf",
+    "RelativePath": "api/AdminApi/insertpdf",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -172,14 +172,19 @@
         "Name": "file",
         "Type": "Microsoft.AspNetCore.Http.IFormFile",
         "IsRequired": false
+      },
+      {
+        "Name": "filename",
+        "Type": "System.String",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "GetMediaCentre",
-    "RelativePath": "api/Admin/mediaCentreGet",
+    "RelativePath": "api/AdminApi/mediaCentreGet",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -187,9 +192,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "InsertMediaCentre",
-    "RelativePath": "api/Admin/mediaCentreInsert",
+    "RelativePath": "api/AdminApi/mediaCentreInsert",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -238,9 +243,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Jamghat.Controllers.AdminController",
+    "ContainingType": "Jamghat.Controllers.AdminApiController",
     "Method": "UploadZip",
-    "RelativePath": "api/Admin/upload-zip",
+    "RelativePath": "api/AdminApi/upload-zip",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,

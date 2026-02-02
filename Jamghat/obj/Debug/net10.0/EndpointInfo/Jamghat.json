@@ -5,10 +5,10 @@
     "version": "1.0"
   },
   "paths": {
-    "/api/Admin/InserContactForm": {
+    "/api/AdminApi/InserContactForm": {
       "post": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "requestBody": {
           "content": {
@@ -36,10 +36,10 @@
         }
       }
     },
-    "/api/Admin/contactforms": {
+    "/api/AdminApi/contactforms": {
       "get": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "responses": {
           "200": {
@@ -48,10 +48,10 @@
         }
       }
     },
-    "/api/Admin/insertpdf": {
+    "/api/AdminApi/insertpdf": {
       "post": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "requestBody": {
           "content": {
@@ -62,11 +62,17 @@
                   "file": {
                     "type": "string",
                     "format": "binary"
+                  },
+                  "filename": {
+                    "type": "string"
                   }
                 }
               },
               "encoding": {
                 "file": {
+                  "style": "form"
+                },
+                "filename": {
                   "style": "form"
                 }
               }
@@ -80,10 +86,10 @@
         }
       }
     },
-    "/api/Admin/getpdf": {
+    "/api/AdminApi/getpdf": {
       "get": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "responses": {
           "200": {
@@ -92,10 +98,10 @@
         }
       }
     },
-    "/api/Admin/apply": {
+    "/api/AdminApi/apply": {
       "post": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "requestBody": {
           "content": {
@@ -199,10 +205,10 @@
         }
       }
     },
-    "/api/Admin/getintershipData": {
+    "/api/AdminApi/getintershipData": {
       "get": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "responses": {
           "200": {
@@ -237,10 +243,10 @@
         }
       }
     },
-    "/api/Admin/mediaCentreInsert": {
+    "/api/AdminApi/mediaCentreInsert": {
       "post": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "requestBody": {
           "content": {
@@ -313,10 +319,10 @@
         }
       }
     },
-    "/api/Admin/mediaCentreGet": {
+    "/api/AdminApi/mediaCentreGet": {
       "get": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "responses": {
           "200": {
@@ -325,10 +331,10 @@
         }
       }
     },
-    "/api/Admin/upload-zip": {
+    "/api/AdminApi/upload-zip": {
       "post": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "requestBody": {
           "content": {
@@ -364,10 +370,10 @@
         }
       }
     },
-    "/api/Admin/images": {
+    "/api/AdminApi/images": {
       "get": {
         "tags": [
-          "Admin"
+          "AdminApi"
         ],
         "parameters": [
           {
@@ -553,7 +559,7 @@
   },
   "tags": [
     {
-      "name": "Admin"
+      "name": "AdminApi"
     },
     {
       "name": "AuthApi"
