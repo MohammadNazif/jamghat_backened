@@ -72,3 +72,4 @@ E:\jamghat\Jamghat\Jamghat\Jamghat\obj\Debug\net10.0\refint\Jamghat.dll
 E:\jamghat\Jamghat\Jamghat\Jamghat\obj\Debug\net10.0\Jamghat.pdb
 E:\jamghat\Jamghat\Jamghat\Jamghat\obj\Debug\net10.0\Jamghat.genruntimeconfig.cache
 E:\jamghat\Jamghat\Jamghat\Jamghat\obj\Debug\net10.0\ref\Jamghat.dll
+E:\jamghat\Jamghat\Jamghat\Jamghat\obj\Debug\net10.0\Jamghat.sourcelink.json

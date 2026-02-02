@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jamghat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7dd0a7cac333652889ad82135883b7f3b0f5de1d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jamghat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jamghat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
