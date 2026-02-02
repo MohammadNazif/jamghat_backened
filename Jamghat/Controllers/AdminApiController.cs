@@ -10,11 +10,11 @@ namespace Jamghat.Controllers
     [Route("api/[controller]")]
     [ApiController]
     //[Authorize(Roles = "Admin")]
-    public class AdminController : ControllerBase
+    public class AdminApiController : ControllerBase
     {
         private readonly IAdminService _adminService;
         private readonly IWebHostEnvironment _env;
-        public AdminController(IAdminService adminService, IWebHostEnvironment env)
+        public AdminApiController(IAdminService adminService, IWebHostEnvironment env)
         {
             _adminService = adminService;
             _env = env;
@@ -37,7 +37,7 @@ namespace Jamghat.Controllers
             return Ok(list);
         }
         [HttpPost("insertpdf")]
-        public async Task<IActionResult> InsertPdf(IFormFile file)
+        public async Task<IActionResult> InsertPdf(IFormFile file, [FromForm] string filename)
         {
             if (file == null || file.Length == 0)
                 return BadRequest("File is required");
@@ -62,7 +62,7 @@ namespace Jamghat.Controllers
             var dbPath = Path.Combine("Uploads/pdfs", file.FileName)
                              .Replace("\\", "/");
 
-            await _adminService.InsertPdfAsync(file.FileName, dbPath);
+            await _adminService.InsertPdfAsync(filename, dbPath);
 
             return Ok(new
             {
